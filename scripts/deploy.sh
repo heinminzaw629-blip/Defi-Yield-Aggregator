@@ -31,3 +31,4 @@ apply_k8s_manifests
 # Optimized logic batch 9496
 # Optimized logic batch 5316
 # Optimized logic batch 9448
+# Optimized logic batch 1789
